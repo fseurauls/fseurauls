@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="img/portada.svg" width="100%" alt="Francisco Seura · Ingeniería en Computación · Universidad de La Serena">
+  <img src="img/portada.svg" width="100%" alt="Francisco Seura · Ingeniería en Computación · Universidad de La Serena · Cargando: preparando mi formación y desarrollando habilidades">
 </p>
 
 ## Sobre mí
 
-Estudiante de **Ingeniería en Computación** en la [Universidad de La Serena](https://www.userena.cl/), Chile.
+Estudiante de **Ingeniería en Computación** en la [Universidad de La Serena](https://www.userena.cl/), Chile. Estoy preparando mi formación y desarrollando habilidades.
 
 <img src="img/nivel.svg" alt="Nivel: 7.º">
 
