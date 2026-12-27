@@ -1,18 +1,19 @@
 <p align="center">
-  <img src="img/portada.svg" width="100%" alt="Francisco Seura · Ingeniería en Computación · Universidad de La Serena · Cargando: preparando mi formación y desarrollando habilidades">
+  <img src="img/terminal.svg" width="100%" alt="Francisco Seura · Ingeniería en Computación · Universidad de La Serena · 7.º nivel · Preparando mi formación y desarrollando habilidades">
 </p>
 
 ## Sobre mí
 
 Estudiante de **Ingeniería en Computación** en la [Universidad de La Serena](https://www.userena.cl/), Chile. Estoy preparando mi formación y desarrollando habilidades.
 
-<img src="img/nivel.svg" alt="Nivel: 7.º">
+Curso el **7.º nivel**.
 
 ## Idiomas
 
-<img src="img/espanol.svg" alt="Español: nativo"> <img src="img/ingles.svg" alt="Inglés">
+- **Español:** nativo
+- **Inglés**
 
-## Proyecto destacado
+## Proyectos en los que he participado
 
 ### [♟️ Ajedrez autónomo en Raspberry Pi 5](https://github.com/CristianRojoA/ajedrez-raspberry-pi-5)
 
